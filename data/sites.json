@@ -1,0 +1,30 @@
+[
+    {
+        "name": "GitHub",
+        "url": "https://github.com/{}",
+        "error_type": "status_code",
+        "error_code": 404,
+        "category": "coding"
+    },
+    {
+        "name": "Twitter",
+        "url": "https://twitter.com/{}",
+        "error_type": "status_code",
+        "error_code": 404,
+        "category": "social"
+    },
+    {
+        "name": "Instagram",
+        "url": "https://www.instagram.com/{}/",
+        "error_type": "status_code",
+        "error_code": 404,
+        "category": "social"
+    },
+    {
+        "name": "Reddit",
+        "url": "https://www.reddit.com/user/{}",
+        "error_type": "status_code",
+        "error_code": 404,
+        "category": "social"
+    }
+]

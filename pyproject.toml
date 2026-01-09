@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nebula-osint"
+version = "0.1.0"
+authors = [
+  { name="Ismail Tasdelen", email="ismailtasdelen@example.com" },
+]
+description = "Advanced OSINT tool for finding user profiles across social networks."
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "httpx>=0.24.0",
+    "rich>=13.4.0",
+    "click>=8.1.0",
+    "pandas>=2.0.0",
+    "fastapi>=0.95.0",
+    "uvicorn>=0.22.0",
+    "jinja2>=3.1.2",
+    "reportlab>=3.6.12",
+    "openpyxl>=3.1.2",
+    "aiohttp>=3.8.4",
+]
+
+[project.scripts]
+nebula = "nebula.cli.main:main"
+
+[tool.black]
+line-length = 88
+target-version = ['py310']
+
+[tool.isort]
+profile = "black"
