@@ -364,8 +364,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Contact & Support
 
 - **Author**: Ismail Tasdelen
-- **GitHub**: [@ismailtasdelen](https://github.com/ismailtasdelen)
-- **Issues**: [Report a bug](https://github.com/ismailtasdelen/NebulaOSINT/issues)
+- **GitHub**: [@ismailtasdelen](https://github.com/ismailtsdln)
+- **Issues**: [Report a bug](https://github.com/ismailtsdln/NebulaOSINT/issues)
 
 ---
 
