@@ -1,30 +1,443 @@
 [
-    {
-        "name": "GitHub",
-        "url": "https://github.com/{}",
-        "error_type": "status_code",
-        "error_code": 404,
-        "category": "coding"
-    },
-    {
-        "name": "Twitter",
-        "url": "https://twitter.com/{}",
-        "error_type": "status_code",
-        "error_code": 404,
-        "category": "social"
-    },
-    {
-        "name": "Instagram",
-        "url": "https://www.instagram.com/{}/",
-        "error_type": "status_code",
-        "error_code": 404,
-        "category": "social"
-    },
-    {
-        "name": "Reddit",
-        "url": "https://www.reddit.com/user/{}",
-        "error_type": "status_code",
-        "error_code": 404,
-        "category": "social"
-    }
+  {
+    "name": "GitHub",
+    "url": "https://github.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "coding"
+  },
+  {
+    "name": "GitLab",
+    "url": "https://gitlab.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "coding"
+  },
+  {
+    "name": "Bitbucket",
+    "url": "https://bitbucket.org/{}/",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "coding"
+  },
+  {
+    "name": "StackOverflow",
+    "url": "https://stackoverflow.com/users/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "coding"
+  },
+  {
+    "name": "CodePen",
+    "url": "https://codepen.io/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "coding"
+  },
+  {
+    "name": "HackerRank",
+    "url": "https://www.hackerrank.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "coding"
+  },
+  {
+    "name": "LeetCode",
+    "url": "https://leetcode.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "coding"
+  },
+  {
+    "name": "Twitter",
+    "url": "https://twitter.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "social"
+  },
+  {
+    "name": "Instagram",
+    "url": "https://www.instagram.com/{}/",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "social"
+  },
+  {
+    "name": "Facebook",
+    "url": "https://www.facebook.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "social"
+  },
+  {
+    "name": "TikTok",
+    "url": "https://www.tiktok.com/@{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "social"
+  },
+  {
+    "name": "LinkedIn",
+    "url": "https://www.linkedin.com/in/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "professional"
+  },
+  {
+    "name": "Pinterest",
+    "url": "https://www.pinterest.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "social"
+  },
+  {
+    "name": "Tumblr",
+    "url": "https://{}.tumblr.com",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "social"
+  },
+  {
+    "name": "Reddit",
+    "url": "https://www.reddit.com/user/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "social"
+  },
+  {
+    "name": "Snapchat",
+    "url": "https://www.snapchat.com/add/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "social"
+  },
+  {
+    "name": "Telegram",
+    "url": "https://t.me/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "social"
+  },
+  {
+    "name": "WhatsApp",
+    "url": "https://wa.me/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "social"
+  },
+  {
+    "name": "YouTube",
+    "url": "https://www.youtube.com/@{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "video"
+  },
+  {
+    "name": "Vimeo",
+    "url": "https://vimeo.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "video"
+  },
+  {
+    "name": "DailyMotion",
+    "url": "https://www.dailymotion.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "video"
+  },
+  {
+    "name": "Twitch",
+    "url": "https://www.twitch.tv/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "gaming"
+  },
+  {
+    "name": "Steam",
+    "url": "https://steamcommunity.com/id/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "gaming"
+  },
+  {
+    "name": "Xbox Live",
+    "url": "https://account.xbox.com/en-us/profile?gamertag={}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "gaming"
+  },
+  {
+    "name": "PlayStation Network",
+    "url": "https://psnprofiles.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "gaming"
+  },
+  {
+    "name": "Discord",
+    "url": "https://discord.com/users/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "gaming"
+  },
+  {
+    "name": "Spotify",
+    "url": "https://open.spotify.com/user/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "music"
+  },
+  {
+    "name": "SoundCloud",
+    "url": "https://soundcloud.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "music"
+  },
+  {
+    "name": "Bandcamp",
+    "url": "https://{}.bandcamp.com",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "music"
+  },
+  {
+    "name": "Last.fm",
+    "url": "https://www.last.fm/user/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "music"
+  },
+  {
+    "name": "Medium",
+    "url": "https://medium.com/@{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "professional"
+  },
+  {
+    "name": "Dev.to",
+    "url": "https://dev.to/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "coding"
+  },
+  {
+    "name": "Behance",
+    "url": "https://www.behance.net/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "professional"
+  },
+  {
+    "name": "Dribbble",
+    "url": "https://dribbble.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "professional"
+  },
+  {
+    "name": "Flickr",
+    "url": "https://www.flickr.com/people/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "photography"
+  },
+  {
+    "name": "500px",
+    "url": "https://500px.com/p/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "photography"
+  },
+  {
+    "name": "DeviantArt",
+    "url": "https://www.deviantart.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "art"
+  },
+  {
+    "name": "ArtStation",
+    "url": "https://www.artstation.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "art"
+  },
+  {
+    "name": "Patreon",
+    "url": "https://www.patreon.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "content"
+  },
+  {
+    "name": "Ko-fi",
+    "url": "https://ko-fi.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "content"
+  },
+  {
+    "name": "HackerNews",
+    "url": "https://news.ycombinator.com/user?id={}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "forum"
+  },
+  {
+    "name": "ProductHunt",
+    "url": "https://www.producthunt.com/@{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "professional"
+  },
+  {
+    "name": "AngelList",
+    "url": "https://angel.co/u/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "professional"
+  },
+  {
+    "name": "Quora",
+    "url": "https://www.quora.com/profile/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "forum"
+  },
+  {
+    "name": "Keybase",
+    "url": "https://keybase.io/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "security"
+  },
+  {
+    "name": "Mastodon",
+    "url": "https://mastodon.social/@{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "social"
+  },
+  {
+    "name": "Duolingo",
+    "url": "https://www.duolingo.com/profile/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "education"
+  },
+  {
+    "name": "Goodreads",
+    "url": "https://www.goodreads.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "books"
+  },
+  {
+    "name": "Wattpad",
+    "url": "https://www.wattpad.com/user/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "books"
+  },
+  {
+    "name": "Strava",
+    "url": "https://www.strava.com/athletes/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "fitness"
+  },
+  {
+    "name": "Etsy",
+    "url": "https://www.etsy.com/shop/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "ecommerce"
+  },
+  {
+    "name": "Linktree",
+    "url": "https://linktr.ee/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "links"
+  },
+  {
+    "name": "Kaggle",
+    "url": "https://www.kaggle.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "datascience"
+  },
+  {
+    "name": "Replit",
+    "url": "https://replit.com/@{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "coding"
+  },
+  {
+    "name": "Itch.io",
+    "url": "https://{}.itch.io",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "gaming"
+  },
+  {
+    "name": "Roblox",
+    "url": "https://www.roblox.com/users/{}/profile",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "gaming"
+  },
+  {
+    "name": "Mixcloud",
+    "url": "https://www.mixcloud.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "music"
+  },
+  {
+    "name": "AboutMe",
+    "url": "https://about.me/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "links"
+  },
+  {
+    "name": "WordPress",
+    "url": "https://{}.wordpress.com",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "blogging"
+  },
+  {
+    "name": "Blogger",
+    "url": "https://{}.blogspot.com",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "blogging"
+  },
+  {
+    "name": "Fiverr",
+    "url": "https://www.fiverr.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "freelance"
+  },
+  {
+    "name": "Upwork",
+    "url": "https://www.upwork.com/freelancers/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "freelance"
+  },
+  {
+    "name": "Gravatar",
+    "url": "https://gravatar.com/{}",
+    "error_type": "status_code",
+    "error_code": 404,
+    "category": "avatar"
+  }
 ]

@@ -1,0 +1,360 @@
+# NebulaOSINT 🌌
+
+<div align="center">
+
+![Python Version](https://img.shields.io/badge/python-3.10%2B-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Status](https://img.shields.io/badge/status-active-success)
+
+**Advanced OSINT Tool for Username Reconnaissance**
+
+NebulaOSINT is a powerful, asynchronous username search tool designed for Open Source Intelligence (OSINT) investigations. Hunt down user profiles across 65+ social networks, coding platforms, gaming sites, and more.
+
+[Features](#features) • [Installation](#installation) • [Usage](#usage) • [Documentation](#documentation)
+
+</div>
+
+---
+
+## 🚀 Features
+
+- **🌐 65+ Platforms**: Search across social media, coding sites, gaming platforms, professional networks, and more
+- **⚡ Asynchronous**: Lightning-fast concurrent requests for efficient scanning
+- **🔍 Fuzzy Search**: Generate username variations and permutations for comprehensive discovery
+- **📊 Multiple Export Formats**: Save results as CSV, JSON, or HTML reports
+- **🎨 Beautiful CLI**: Rich terminal interface with progress bars and colored output
+- **🔒 Proxy Support**: Route requests through proxy servers for privacy
+- **⏱️ Configurable Timeouts**: Adjust request timeouts based on your needs
+- **🔌 Extensible**: Easy-to-add new platforms via JSON configuration
+- **🐍 Modern Python**: Built with Python 3.10+ using async/await patterns
+
+---
+
+## 📋 Supported Platforms
+
+### 💻 Coding & Development
+GitHub, GitLab, Bitbucket, StackOverflow, CodePen, HackerRank, LeetCode, Dev.to, Replit
+
+### 📱 Social Media
+Twitter, Instagram, Facebook, TikTok, Pinterest, Tumblr, Reddit, Snapchat, Telegram, WhatsApp, Mastodon
+
+### 💼 Professional
+LinkedIn, Medium, Behance, Dribbble, ProductHunt, AngelList
+
+### 🎮 Gaming
+Twitch, Steam, Xbox Live, PlayStation Network, Discord, Itch.io, Roblox
+
+### 🎵 Music
+Spotify, SoundCloud, Bandcamp, Last.fm, Mixcloud
+
+### 🎬 Video & Streaming
+YouTube, Vimeo, DailyMotion
+
+### 📸 Photography & Art
+Flickr, 500px, DeviantArt, ArtStation
+
+### 💰 Content Creation
+Patreon, Ko-fi
+
+### 🛒 Freelance & E-commerce
+Fiverr, Upwork, Etsy
+
+### 📚 Books & Education
+Goodreads, Wattpad, Duolingo
+
+### 💬 Forums & Communities
+HackerNews, Quora
+
+### 🔐 Security
+Keybase
+
+### 📊 Data Science
+Kaggle
+
+### 📝 Blogging
+WordPress, Blogger
+
+### 💪 Fitness
+Strava
+
+### 🔗 Profile & Links
+Linktree, AboutMe, Gravatar
+
+---
+
+## 🔧 Installation
+
+### Prerequisites
+- Python 3.10 or higher
+- pip package manager
+
+### Quick Install
+
+```bash
+# Clone the repository
+git clone https://github.com/ismailtasdelen/NebulaOSINT.git
+cd NebulaOSINT
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Or install in development mode
+pip install -e .
+```
+
+### Using pip (future)
+
+```bash
+pip install nebula-osint
+```
+
+---
+
+## 📖 Usage
+
+### Basic Search
+
+```bash
+# Search for a username
+nebula johndoe
+
+# With Python module
+python -m nebula.cli.main johndoe
+```
+
+### Advanced Options
+
+```bash
+# Fuzzy search with username variations
+nebula johndoe --fuzzy
+
+# Custom timeout (default: 10 seconds)
+nebula johndoe --timeout 15
+
+# Use proxy
+nebula johndoe --proxy http://127.0.0.1:8080
+
+# Export results
+nebula johndoe --csv results.csv
+nebula johndoe --json results.json
+nebula johndoe --html results.html
+
+# Combine options
+nebula johndoe --fuzzy --timeout 20 --csv output.csv --html report.html
+```
+
+### Command Line Options
+
+| Option | Description |
+|--------|-------------|
+| `USERNAME` | Target username to search (required) |
+| `--fuzzy` | Enable fuzzy search with username permutations |
+| `--timeout` | Request timeout in seconds (default: 10) |
+| `--proxy` | Proxy URL (e.g., http://127.0.0.1:8080) |
+| `--csv` | Export results to CSV file |
+| `--json` | Export results to JSON file |
+| `--html` | Export results to HTML file |
+| `--help` | Show help message |
+
+---
+
+## 📊 Output Examples
+
+### Terminal Output
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│       _   __     __            __      ____  _____ _____    │
+│      | \ | |    | |           | |    / __ \|  ___|_   _|   │
+│      |  \| | ___| |__  _   _  | |   | |  | | |___  | |     │
+│      | . ` |/ _ \ '_ \| | | | | |   | |  | |\___ \ | |     │
+│      | |\  |  __/ |_) | |_| | | |___| |__| |____| || |_    │
+│      |_| \_|\___|_.__/ \__,_| |______\____/|_____/_____|   │
+│                                                             │
+│    NebulaOSINT - Advanced User Reconnaissance Tool         │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+
+                    Search Results                    
+┏━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━┓
+┃ Site         ┃ Username ┃ Status  ┃ URL               ┃
+┡━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━┩
+│ GitHub       │ johndoe  │  FOUND  │ https://github... │
+│ Twitter      │ johndoe  │  FOUND  │ https://twitter...│
+│ Instagram    │ johndoe  │  FOUND  │ https://instagr...│
+└──────────────┴──────────┴─────────┴───────────────────┘
+
+Success: Found 3 matches.
+```
+
+### JSON Output
+
+```json
+[
+  {
+    "site_name": "GitHub",
+    "username": "johndoe",
+    "url": "https://github.com/johndoe",
+    "found": true,
+    "response_time": 0.234,
+    "category": "coding"
+  },
+  {
+    "site_name": "Twitter",
+    "username": "johndoe",
+    "url": "https://twitter.com/johndoe",
+    "found": true,
+    "response_time": 0.412,
+    "category": "social"
+  }
+]
+```
+
+---
+
+## ⚙️ Configuration
+
+### Adding Custom Platforms
+
+Edit `data/sites.json` to add new platforms:
+
+```json
+{
+  "name": "NewPlatform",
+  "url": "https://newplatform.com/users/{}",
+  "error_type": "status_code",
+  "error_code": 404,
+  "category": "custom"
+}
+```
+
+**Parameters:**
+- `name`: Platform display name
+- `url`: URL template (use `{}` as username placeholder)
+- `error_type`: Detection method (`status_code`, `response_text`, etc.)
+- `error_code`: Expected error code when user doesn't exist
+- `category`: Platform category for organization
+
+---
+
+## 🏗️ Architecture
+
+```
+NebulaOSINT/
+├── data/
+│   └── sites.json          # Platform database
+├── nebula/
+│   ├── api/                # REST API module (future)
+│   ├── cli/                # Command-line interface
+│   │   └── main.py         # CLI entry point
+│   ├── core/               # Core functionality
+│   │   ├── engine.py       # Search orchestration
+│   │   ├── permutation.py  # Username variations
+│   │   └── sites.py        # Site management
+│   ├── network/            # Network layer
+│   │   └── requester.py    # Async HTTP requests
+│   ├── outputs/            # Export handlers
+│   │   └── reporter.py     # CSV/JSON/HTML export
+│   └── plugins/            # Plugin system (future)
+├── tests/                  # Test suite
+├── pyproject.toml          # Project metadata
+└── requirements.txt        # Dependencies
+```
+
+---
+
+## 🔬 Development
+
+### Running Tests
+
+```bash
+# Run all tests
+pytest
+
+# Run with coverage
+pytest --cov=nebula
+
+# Run specific test file
+pytest tests/test_engine.py
+```
+
+### Code Style
+
+```bash
+# Format code with Black
+black nebula/
+
+# Sort imports with isort
+isort nebula/
+
+# Lint with flake8
+flake8 nebula/
+```
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Here's how you can help:
+
+1. **Fork** the repository
+2. **Create** a feature branch (`git checkout -b feature/AmazingFeature`)
+3. **Commit** your changes (`git commit -m 'Add some AmazingFeature'`)
+4. **Push** to the branch (`git push origin feature/AmazingFeature`)
+5. **Open** a Pull Request
+
+### Areas for Contribution
+
+- 🌐 Add more platforms to `sites.json`
+- 🐛 Fix bugs and improve stability
+- 📝 Improve documentation
+- ✨ Add new features (API, GUI, plugins)
+- 🧪 Write tests
+- 🌍 Add internationalization
+
+---
+
+## 📝 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+## ⚠️ Legal Disclaimer
+
+**NebulaOSINT** is intended for legal security research and educational purposes only. Users are responsible for complying with all applicable laws and regulations. The developers assume no liability for misuse of this tool.
+
+**Ethical Use Guidelines:**
+- ✅ Obtain proper authorization before testing
+- ✅ Respect privacy and terms of service
+- ✅ Use for security research and OSINT investigations
+- ❌ Do not use for harassment or malicious purposes
+- ❌ Do not violate platform terms of service
+- ❌ Do not perform unauthorized access attempts
+
+---
+
+## 🙏 Acknowledgments
+
+- Built with ❤️ by [Ismail Tasdelen](https://github.com/ismailtasdelen)
+- Inspired by tools like Sherlock, Maigret, and WhatsMyName
+- Special thanks to the OSINT community
+
+---
+
+## 📞 Contact & Support
+
+- **Author**: Ismail Tasdelen
+- **GitHub**: [@ismailtasdelen](https://github.com/ismailtasdelen)
+- **Issues**: [Report a bug](https://github.com/ismailtasdelen/NebulaOSINT/issues)
+
+---
+
+<div align="center">
+
+**If you find NebulaOSINT useful, please give it a ⭐!**
+
+Made with 🌌 for the OSINT community
+
+</div>
