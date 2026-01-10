@@ -16,7 +16,7 @@ NebulaOSINT now supports **223 platforms** (up from 65) - a **243% increase!**
 
 ```bash
 # Clone the repository
-git clone https://github.com/ismailtasdelen/NebulaOSINT.git
+git clone https://github.com/ismailtsdln/NebulaOSINT.git
 cd NebulaOSINT
 
 # Install dependencies

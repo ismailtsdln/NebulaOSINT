@@ -75,7 +75,7 @@ NebulaOSINT is a powerful, asynchronous username search tool designed for Open S
 
 ```bash
 # Clone the repository
-git clone https://github.com/ismailtasdelen/NebulaOSINT.git
+git clone https://github.com/ismailtsdln/NebulaOSINT.git
 cd NebulaOSINT
 
 # Install dependencies
