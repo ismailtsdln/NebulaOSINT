@@ -8,7 +8,7 @@
 
 **Advanced OSINT Tool for Username Reconnaissance**
 
-NebulaOSINT is a powerful, asynchronous username search tool designed for Open Source Intelligence (OSINT) investigations. Hunt down user profiles across 65+ social networks, coding platforms, gaming sites, and more.
+NebulaOSINT is a powerful, asynchronous username search tool designed for Open Source Intelligence (OSINT) investigations. Hunt down user profiles across 223+ social networks, coding platforms, gaming sites, and more.
 
 [Features](#features) • [Installation](#installation) • [Usage](#usage) • [Documentation](#documentation)
 
@@ -18,7 +18,7 @@ NebulaOSINT is a powerful, asynchronous username search tool designed for Open S
 
 ## 🚀 Features
 
-- **🌐 65+ Platforms**: Search across social media, coding sites, gaming platforms, professional networks, and more
+- **🌐 223+ Platforms**: Search across social media, coding sites, gaming platforms, professional networks, and more
 - **⚡ Asynchronous**: Lightning-fast concurrent requests for efficient scanning
 - **🔍 Fuzzy Search**: Generate username variations and permutations for comprehensive discovery
 - **📊 Multiple Export Formats**: Save results as CSV, JSON, or HTML reports
@@ -32,53 +32,71 @@ NebulaOSINT is a powerful, asynchronous username search tool designed for Open S
 
 ## 📋 Supported Platforms
 
-### 💻 Coding & Development
-GitHub, GitLab, Bitbucket, StackOverflow, CodePen, HackerRank, LeetCode, Dev.to, Replit
+### 💻 Coding & Development (18 sites)
+GitHub, GitLab, Bitbucket, StackOverflow, CodePen, HackerRank, LeetCode, CodeForces, CodeChef, AtCoder, TopCoder, Exercism, Glitch, Observable, JSFiddle, Replit, Dev.to, Kaggle
 
-### 📱 Social Media
-Twitter, Instagram, Facebook, TikTok, Pinterest, Tumblr, Reddit, Snapchat, Telegram, WhatsApp, Mastodon
+### 📱 Social Media (30 sites)
+Twitter, Instagram, Facebook, TikTok, Pinterest, Tumblr, Reddit, Snapchat, Telegram, WhatsApp, Mastodon, VK, Odnoklassniki, Weibo, Douban, Xiaohongshu, Threads, Bluesky, Clubhouse, Discord, Viber, Line, Kik, MeWe, Parler, Gab, Truth Social, Gettr, Minds, Diaspora
 
-### 💼 Professional
-LinkedIn, Medium, Behance, Dribbble, ProductHunt, AngelList
+### 💼 Professional (15 sites)
+LinkedIn, Medium, Behance, Dribbble, ProductHunt, AngelList, Wellfound, Xing, ResearchGate, Academia, ORCID, Crunchbase, Polywork, Contra, Hired
 
-### 🎮 Gaming
-Twitch, Steam, Xbox Live, PlayStation Network, Discord, Itch.io, Roblox
+### 🎮 Gaming (18 sites)
+Steam, Xbox Live, PlayStation Network, Itch.io, Roblox, Epic Games, Chess.com, Lichess, Kongregate, Armor Games, Newgrounds, Minecraft, Fortnite Tracker, Osu!, Smite Guru, Paladins Guru, Game Jolt, Razer Cortex
 
-### 🎵 Music
-Spotify, SoundCloud, Bandcamp, Last.fm, Mixcloud
+### 🎵 Music (12 sites)
+Spotify, SoundCloud, Bandcamp, Last.fm, Mixcloud, Audiomack, ReverbNation, Apple Music, Deezer, Tidal, Genius, Musically
 
-### 🎬 Video & Streaming
-YouTube, Vimeo, DailyMotion
+### 🎬 Video & Streaming (12 sites)
+YouTube, Vimeo, DailyMotion, Rumble, Bitchute, DTube, Trovo, Kick, Twitch, Livestream, Caffeine, BIGO LIVE
 
-### 📸 Photography & Art
-Flickr, 500px, DeviantArt, ArtStation
+### 📸 Photography (7 sites)
+Flickr, 500px, Unsplash, VSCO, EyeEm, ViewBug, YouPic
 
-### 💰 Content Creation
-Patreon, Ko-fi
+### 🎨 Art (8 sites)
+DeviantArt, ArtStation, Pixiv, CGSociety, Sketchfab, Cara, Fur Affinity, Coroflot
 
-### 🛒 Freelance & E-commerce
-Fiverr, Upwork, Etsy
+### 💰 Content Creation (8 sites)
+Patreon, Ko-fi, BuyMeACoffee, OnlyFans, Fansly, Substack, Ghost, Gumroad
 
-### 📚 Books & Education
-Goodreads, Wattpad, Duolingo
+### 💬 Forums & Communities (10 sites)
+HackerNews, Quora, Stack Exchange, Lobsters, Slashdot, Disqus, Discourse, phpBB, Kongregate Forums, Fandom
 
-### 💬 Forums & Communities
-HackerNews, Quora
+### 🔐 Security & Hacking (8 sites)
+Keybase, HackerOne, Bugcrowd, TryHackMe, HackTheBox, Root-Me, Vulnhub, PentesterLab
 
-### 🔐 Security
-Keybase
+### 📚 Education (8 sites)
+Duolingo, Coursera, Udemy, Khan Academy, edX, Skillshare, Udacity, Memrise
 
-### 📊 Data Science
-Kaggle
+### 📖 Books & Writing (7 sites)
+Goodreads, Wattpad, Archive of Our Own, FanFiction.net, LibraryThing, Scribophile, BookBub
 
-### 📝 Blogging
-WordPress, Blogger
+### 💪 Fitness & Health (7 sites)
+Strava, MyFitnessPal, Fitbit, MapMyRun, Nike Run Club, Garmin Connect, Peloton
 
-### 💪 Fitness
-Strava
+### 🛒 E-commerce (8 sites)
+Etsy, eBay, Mercari, Poshmark, Depop, Vinted, Grailed, Reverb
 
-### 🔗 Profile & Links
-Linktree, AboutMe, Gravatar
+### 💼 Freelance (6 sites)
+Fiverr, Upwork, Freelancer, Guru, PeoplePerHour, Toptal
+
+### 📝 Blogging (6 sites)
+WordPress, Blogger, LiveJournal, Typepad, Weebly, Wix
+
+### 💎 Crypto & Blockchain (10 sites)
+CoinBase, Binance, OpenSea, Rarible, Foundation, SuperRare, KnownOrigin, Nifty Gateway, Etherscan, Mirror.xyz
+
+### 💕 Dating (8 sites)
+Match, OKCupid, Plenty of Fish, Badoo, Hinge, Bumble, Coffee Meets Bagel, eHarmony
+
+### ✈️ Travel (8 sites)
+TripAdvisor, Airbnb, Couchsurfing, Atlas Obscura, Booking.com, Hostelworld, Lonely Planet, Foursquare
+
+### 🔗 Links & Profiles (6 sites)
+Linktree, AboutMe, Carrd, Bio.link, Campsite, Beacons
+
+### 🖼️ Avatar & Identity (3 sites)
+Gravatar, Libravatar, Identicon
 
 ---
 
