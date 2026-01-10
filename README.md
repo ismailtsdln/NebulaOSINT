@@ -32,71 +32,36 @@ NebulaOSINT is a powerful, asynchronous username search tool designed for Open S
 
 ## 📋 Supported Platforms
 
-### 💻 Coding & Development (18 sites)
-GitHub, GitLab, Bitbucket, StackOverflow, CodePen, HackerRank, LeetCode, CodeForces, CodeChef, AtCoder, TopCoder, Exercism, Glitch, Observable, JSFiddle, Replit, Dev.to, Kaggle
+<div align="center">
 
-### 📱 Social Media (30 sites)
-Twitter, Instagram, Facebook, TikTok, Pinterest, Tumblr, Reddit, Snapchat, Telegram, WhatsApp, Mastodon, VK, Odnoklassniki, Weibo, Douban, Xiaohongshu, Threads, Bluesky, Clubhouse, Discord, Viber, Line, Kik, MeWe, Parler, Gab, Truth Social, Gettr, Minds, Diaspora
+| Category | Count | Platforms |
+|----------|:-----:|-----------|
+| 💻 **Coding & Development** | **18** | GitHub, GitLab, Bitbucket, StackOverflow, CodePen, HackerRank, LeetCode, CodeForces, CodeChef, AtCoder, TopCoder, Exercism, Glitch, Observable, JSFiddle, Replit, Dev.to, Kaggle |
+| 📱 **Social Media** | **30** | Twitter, Instagram, Facebook, TikTok, Pinterest, Tumblr, Reddit, Snapchat, Telegram, WhatsApp, Mastodon, VK, Odnoklassniki, Weibo, Douban, Xiaohongshu, Threads, Bluesky, Clubhouse, Discord, Viber, Line, Kik, MeWe, Parler, Gab, Truth Social, Gettr, Minds, Diaspora |
+| 💼 **Professional** | **15** | LinkedIn, Medium, Behance, Dribbble, ProductHunt, AngelList, Wellfound, Xing, ResearchGate, Academia, ORCID, Crunchbase, Polywork, Contra, Hired |
+| 🎮 **Gaming** | **18** | Steam, Xbox Live, PlayStation Network, Itch.io, Roblox, Epic Games, Chess.com, Lichess, Kongregate, Armor Games, Newgrounds, Minecraft, Fortnite Tracker, Osu!, Smite Guru, Paladins Guru, Game Jolt, Razer Cortex |
+| 🎵 **Music** | **12** | Spotify, SoundCloud, Bandcamp, Last.fm, Mixcloud, Audiomack, ReverbNation, Apple Music, Deezer, Tidal, Genius, Musically |
+| 🎬 **Video & Streaming** | **12** | YouTube, Vimeo, DailyMotion, Rumble, Bitchute, DTube, Trovo, Kick, Twitch, Livestream, Caffeine, BIGO LIVE |
+| 📸 **Photography** | **7** | Flickr, 500px, Unsplash, VSCO, EyeEm, ViewBug, YouPic |
+| 🎨 **Art** | **8** | DeviantArt, ArtStation, Pixiv, CGSociety, Sketchfab, Cara, Fur Affinity, Coroflot |
+| 💰 **Content Creation** | **8** | Patreon, Ko-fi, BuyMeACoffee, OnlyFans, Fansly, Substack, Ghost, Gumroad |
+| 💬 **Forums & Communities** | **10** | HackerNews, Quora, Stack Exchange, Lobsters, Slashdot, Disqus, Discourse, phpBB, Kongregate Forums, Fandom |
+| 🔐 **Security & Hacking** | **8** | Keybase, HackerOne, Bugcrowd, TryHackMe, HackTheBox, Root-Me, Vulnhub, PentesterLab |
+| 📚 **Education** | **8** | Duolingo, Coursera, Udemy, Khan Academy, edX, Skillshare, Udacity, Memrise |
+| 📖 **Books & Writing** | **7** | Goodreads, Wattpad, Archive of Our Own, FanFiction.net, LibraryThing, Scribophile, BookBub |
+| 💪 **Fitness & Health** | **7** | Strava, MyFitnessPal, Fitbit, MapMyRun, Nike Run Club, Garmin Connect, Peloton |
+| 🛒 **E-commerce** | **8** | Etsy, eBay, Mercari, Poshmark, Depop, Vinted, Grailed, Reverb |
+| 💼 **Freelance** | **6** | Fiverr, Upwork, Freelancer, Guru, PeoplePerHour, Toptal |
+| 📝 **Blogging** | **6** | WordPress, Blogger, LiveJournal, Typepad, Weebly, Wix |
+| 💎 **Crypto & Blockchain** | **10** | CoinBase, Binance, OpenSea, Rarible, Foundation, SuperRare, KnownOrigin, Nifty Gateway, Etherscan, Mirror.xyz |
+| 💕 **Dating** | **8** | Match, OKCupid, Plenty of Fish, Badoo, Hinge, Bumble, Coffee Meets Bagel, eHarmony |
+| ✈️ **Travel** | **8** | TripAdvisor, Airbnb, Couchsurfing, Atlas Obscura, Booking.com, Hostelworld, Lonely Planet, Foursquare |
+| 🔗 **Links & Profiles** | **6** | Linktree, AboutMe, Carrd, Bio.link, Campsite, Beacons |
+| 🖼️ **Avatar & Identity** | **3** | Gravatar, Libravatar, Identicon |
 
-### 💼 Professional (15 sites)
-LinkedIn, Medium, Behance, Dribbble, ProductHunt, AngelList, Wellfound, Xing, ResearchGate, Academia, ORCID, Crunchbase, Polywork, Contra, Hired
+**Total: 223 Platforms across 22 Categories**
 
-### 🎮 Gaming (18 sites)
-Steam, Xbox Live, PlayStation Network, Itch.io, Roblox, Epic Games, Chess.com, Lichess, Kongregate, Armor Games, Newgrounds, Minecraft, Fortnite Tracker, Osu!, Smite Guru, Paladins Guru, Game Jolt, Razer Cortex
-
-### 🎵 Music (12 sites)
-Spotify, SoundCloud, Bandcamp, Last.fm, Mixcloud, Audiomack, ReverbNation, Apple Music, Deezer, Tidal, Genius, Musically
-
-### 🎬 Video & Streaming (12 sites)
-YouTube, Vimeo, DailyMotion, Rumble, Bitchute, DTube, Trovo, Kick, Twitch, Livestream, Caffeine, BIGO LIVE
-
-### 📸 Photography (7 sites)
-Flickr, 500px, Unsplash, VSCO, EyeEm, ViewBug, YouPic
-
-### 🎨 Art (8 sites)
-DeviantArt, ArtStation, Pixiv, CGSociety, Sketchfab, Cara, Fur Affinity, Coroflot
-
-### 💰 Content Creation (8 sites)
-Patreon, Ko-fi, BuyMeACoffee, OnlyFans, Fansly, Substack, Ghost, Gumroad
-
-### 💬 Forums & Communities (10 sites)
-HackerNews, Quora, Stack Exchange, Lobsters, Slashdot, Disqus, Discourse, phpBB, Kongregate Forums, Fandom
-
-### 🔐 Security & Hacking (8 sites)
-Keybase, HackerOne, Bugcrowd, TryHackMe, HackTheBox, Root-Me, Vulnhub, PentesterLab
-
-### 📚 Education (8 sites)
-Duolingo, Coursera, Udemy, Khan Academy, edX, Skillshare, Udacity, Memrise
-
-### 📖 Books & Writing (7 sites)
-Goodreads, Wattpad, Archive of Our Own, FanFiction.net, LibraryThing, Scribophile, BookBub
-
-### 💪 Fitness & Health (7 sites)
-Strava, MyFitnessPal, Fitbit, MapMyRun, Nike Run Club, Garmin Connect, Peloton
-
-### 🛒 E-commerce (8 sites)
-Etsy, eBay, Mercari, Poshmark, Depop, Vinted, Grailed, Reverb
-
-### 💼 Freelance (6 sites)
-Fiverr, Upwork, Freelancer, Guru, PeoplePerHour, Toptal
-
-### 📝 Blogging (6 sites)
-WordPress, Blogger, LiveJournal, Typepad, Weebly, Wix
-
-### 💎 Crypto & Blockchain (10 sites)
-CoinBase, Binance, OpenSea, Rarible, Foundation, SuperRare, KnownOrigin, Nifty Gateway, Etherscan, Mirror.xyz
-
-### 💕 Dating (8 sites)
-Match, OKCupid, Plenty of Fish, Badoo, Hinge, Bumble, Coffee Meets Bagel, eHarmony
-
-### ✈️ Travel (8 sites)
-TripAdvisor, Airbnb, Couchsurfing, Atlas Obscura, Booking.com, Hostelworld, Lonely Planet, Foursquare
-
-### 🔗 Links & Profiles (6 sites)
-Linktree, AboutMe, Carrd, Bio.link, Campsite, Beacons
-
-### 🖼️ Avatar & Identity (3 sites)
-Gravatar, Libravatar, Identicon
+</div>
 
 ---
 
@@ -116,15 +81,11 @@ cd NebulaOSINT
 # Install dependencies
 pip install -r requirements.txt
 
-# Or install in development mode
+# Install in development mode (enables 'nebula' command)
 pip install -e .
 ```
 
-### Using pip (future)
-
-```bash
-pip install nebula-osint
-```
+After installation with `pip install -e .`, you can use the short command `nebula` instead of `python -m nebula.cli.main`
 
 ---
 
@@ -133,32 +94,35 @@ pip install nebula-osint
 ### Basic Search
 
 ```bash
-# Search for a username
-nebula johndoe
+# Short command (after pip install -e .)
+nebula username
 
-# With Python module
-python -m nebula.cli.main johndoe
+# Or using Python module directly
+python -m nebula.cli.main username
 ```
 
 ### Advanced Options
 
 ```bash
 # Fuzzy search with username variations
-nebula johndoe --fuzzy
+nebula username --fuzzy
 
 # Custom timeout (default: 10 seconds)
-nebula johndoe --timeout 15
+nebula username --timeout 15
 
-# Use proxy
-nebula johndoe --proxy http://127.0.0.1:8080
+# Use proxy for privacy
+nebula username --proxy http://127.0.0.1:8080
 
-# Export results
-nebula johndoe --csv results.csv
-nebula johndoe --json results.json
-nebula johndoe --html results.html
+# Export results to different formats
+nebula username --csv results.csv
+nebula username --json results.json
+nebula username --html report.html
 
-# Combine options
-nebula johndoe --fuzzy --timeout 20 --csv output.csv --html report.html
+# Combine multiple options
+nebula username --fuzzy --timeout 20 --csv output.csv --html report.html
+
+# Real-world example
+nebula johndoe --fuzzy --timeout 25 --proxy http://127.0.0.1:8080 --html investigation.html
 ```
 
 ### Command Line Options
@@ -167,12 +131,18 @@ nebula johndoe --fuzzy --timeout 20 --csv output.csv --html report.html
 |--------|-------------|
 | `USERNAME` | Target username to search (required) |
 | `--fuzzy` | Enable fuzzy search with username permutations |
-| `--timeout` | Request timeout in seconds (default: 10) |
-| `--proxy` | Proxy URL (e.g., http://127.0.0.1:8080) |
-| `--csv` | Export results to CSV file |
-| `--json` | Export results to JSON file |
-| `--html` | Export results to HTML file |
-| `--help` | Show help message |
+| `--timeout INTEGER` | Request timeout in seconds (default: 10) |
+| `--proxy URL` | Proxy URL (e.g., http://127.0.0.1:8080) |
+| `--csv FILE` | Export results to CSV file |
+| `--json FILE` | Export results to JSON file |
+| `--html FILE` | Export results to HTML file |
+| `--help` | Show help message and exit |
+
+### Command Shortcuts
+
+After installing with `pip install -e .`, you can use:
+- ✅ `nebula username` (short and clean)
+- ⚠️ `python -m nebula.cli.main username` (also works, but longer)
 
 ---
 
